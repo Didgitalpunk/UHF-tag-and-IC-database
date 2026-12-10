@@ -2,7 +2,7 @@
 This repo is a collection of datasheets, tools, programs, and other, related to UHF RFID.
 most notably, there's three main things:
 
-- [Digits' mdid list](https://github.com/Didgitalpunk/UHF-tag-and-IC-database/blob/main/Digits'_mdid_list.json), a deeper version of the MDID list from GS1, with corrected website links, extra info on the chips, and most importantly, TMNs for all the chips I could get info on! This list is regularly updated through research, new chip acquisitions, new MDID list entries from GS1 themselves, etc. if you want to contribute, don't hesitate to contact me, or make a pull request! 
+- [Digits' mdid list](https://github.com/Didgitalpunk/UHF-tag-and-IC-database/blob/main/Digits'_mdid_list.json), a deeper version of the MDID list from GS1, with corrected website links, extra info on the chips, and most importantly, TMNs for all the chips I could get info on! This list is regularly updated through research, new chip acquisitions, new MDID list entries from GS1 themselves, etc. if you want to contribute, don't hesitate to contact me, make a pull request, or simply open an issue with the info that needs to be added.
 
 - [The mdid search engine](https://github.com/Didgitalpunk/UHF-tag-and-IC-database/blob/main/MDID_Search_Engine.py), which allows you to type in a TID and see what info is contained automatically by searching [digits' mdid list](https://github.com/Didgitalpunk/UHF-tag-and-IC-database/blob/main/Digits'_mdid_list.json) and returning what it finds, as well as decoding which GS1 TDS options are enabled. this requires the Digits'_mdid_list.json to be present in the same directory to work.
 
