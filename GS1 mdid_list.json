@@ -1,7 +1,7 @@
 {
   "name": "EPC MDID list",
   "publisher": "GS1 AISBL",
-  "version": "2023-11-03T08:57:00Z",
+  "version": "2026-04-22T14:29:20Z",
   "sourceUrl": "https://www.gs1.org/epcglobal/standards/mdid",
   "email": "MDID@gs1.org",
   "registeredMaskDesigners": [
@@ -89,6 +89,30 @@
           "tmnBinary": "000101000000",
           "modelName": "Monza X-2K",
           "productUrl": "https://support.impinj.com/hc/en-us/articles/202756848-Monza-X-2K-Dura-Product-Brief-Datasheet"
+        },
+        {
+          "tmnHex": "1A0",
+          "tmnBinary": "000110100000",
+          "modelName": "M770",
+          "productUrl": "https://support.impinj.com/hc/en-us/articles/360010797539-Impinj-M700-Series-Tag-Chips-Product-Brief-Datasheet"
+        },
+    	{
+          "tmnHex": "1B0",
+          "tmnBinary": "000110110000",
+          "modelName": "M830 / M850",
+          "productUrl": "https://support.impinj.com/hc/en-us/articles/17197826632979-Impinj-M800-Series-Tag-Chips-Product-Brief-Datasheet"
+        },
+        {
+          "tmnHex": "1C0",
+          "tmnBinary": "000111000000",
+          "modelName": "M780",
+          "productUrl": "https://support.impinj.com/hc/en-us/articles/11089868842387-Impinj-M700-Series-Tag-Chips-with-Extended-Memory-Product-Brief-Datasheet"
+        },
+        {
+          "tmnHex": "1C1",
+          "tmnBinary": "000110100001",
+          "modelName": "M781",
+          "productUrl": "https://support.impinj.com/hc/en-us/articles/11089868842387-Impinj-M700-Series-Tag-Chips-with-Extended-Memory-Product-Brief-Datasheet"
         }
       ]
     },
@@ -147,57 +171,138 @@
         {
           "tmnHex": "003",
           "tmnBinary": "000000000011",
-          "modelName": "G2 XM"
+          "modelName": "G2XM"
         },
         {
           "tmnHex": "004",
           "tmnBinary": "000000000100",
-          "modelName": "G2 XL"
+          "modelName": "G2XL"
         },
         {
           "tmnHex": "806",
           "tmnBinary": "100000000110",
-          "modelName": "G2 iL"
+          "modelName": "G2iL",
+          "productUrl": "https://www.nxp.com/products/SL3S1203_1213"
         },
         {
           "tmnHex": "807",
           "tmnBinary": "100000000111",
-          "modelName": "G2 iL+"
+          "modelName": "G2iL+",
+          "productUrl": "https://www.nxp.com/products/SL3S1203_1213"
         },
         {
           "tmnHex": "80A",
           "tmnBinary": "100000001010",
-          "modelName": "G2 iM"
+          "modelName": "G2iM",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-g2im-and-g2im-plus:SL3S1003_1013"
         },
         {
           "tmnHex": "80B",
           "tmnBinary": "100000001011",
-          "modelName": "G2 iM+"
-        },
-        {
-          "tmnHex": "810",
-          "tmnBinary": "100000010000",
-          "modelName": "UCODE 7"
+          "modelName": "G2iM+",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-g2im-and-g2im-plus:SL3S1003_1013"
         },
         {
           "tmnHex": "811",
           "tmnBinary": "100000010001",
-          "modelName": "UCODE 7m"
+          "modelName": "UCODE 7m",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-7-7m:SL3S1204"
+        },  
+        {
+          "tmnHex": "890",
+          "tmnBinary": "100010010000",
+          "modelName": "UCODE 7",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-7-7m:SL3S1204"
         },
         {
-          "tmnHex": "812",
-          "tmnBinary": "100000010010",
-          "modelName": "UCODE 7xm"
+          "tmnHex": "891",
+          "tmnBinary": "100010010001",
+          "modelName": "UCODE 7m",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-7-7m:SL3S1204"
+        },
+        {
+          "tmnHex": "894",
+          "tmnBinary": "100010010100",
+          "modelName": "UCODE 8",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-uhf/ucode-8-8m:SL3S1205-15?&fsrch=1&sr=2&pageNum=1"
+        },
+        {
+          "tmnHex": "897",
+          "tmnBinary": "100010010111",
+          "modelName": "UCODE 9xm",
+          "productUrl": "https://www.nxp.com/products/UCODE-9xm"
+        }, 
+        {
+          "tmnHex": "906",
+          "tmnBinary": "100100000110",
+          "modelName": "G2iL",
+          "productUrl": "https://www.nxp.com/products/SL3S1203_1213"
+        },
+        {
+          "tmnHex": "907",
+          "tmnBinary": "100100000111",
+          "modelName": "G2iL+",
+          "productUrl": "https://www.nxp.com/products/SL3S1203_1213"
+        },
+        {
+          "tmnHex": "913",
+          "tmnBinary": "100100010011",
+          "modelName": "UCODE Guard",
+          "productUrl": "https://www.nxp.com/products/UCODE-GUARD"
+        },
+        {
+          "tmnHex": "915",
+          "tmnBinary": "100100010101",
+          "modelName": "UCODE 9",
+          "productUrl": "https://www.nxp.com/products/SL3S1206FUD2"
+        },
+        {
+          "tmnHex": "994",
+          "tmnBinary": "100110010100",
+          "modelName": "UCODE 8m",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-uhf/ucode-8-8m:SL3S1205-15?&fsrch=1&sr=2&pageNum=1"
+        },
+        {
+          "tmnHex": "995",
+          "tmnBinary": "100110010101",
+          "modelName": "UCODE 9",
+          "productUrl": "https://www.nxp.com/products/SL3S1206FUD2"
+        },
+        {
+          "tmnHex": "A16",
+          "tmnBinary": "101000010110",
+          "modelName": "UCODE 9xe",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-9xe-ucode-9-with-more-epc-memory:UCODE-9xe"
+        },        
+        {
+          "tmnHex": "A96",
+          "tmnBinary": "101010010110",
+          "modelName": "UCODE 9xe",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-9xe-ucode-9-with-more-epc-memory:UCODE-9xe"
+        },
+        {
+          "tmnHex": "B06",
+          "tmnBinary": "101100000110",
+          "modelName": "G2iL",
+          "productUrl": "https://www.nxp.com/products/SL3S1203_1213"
+        },
+        {
+          "tmnHex": "B07",
+          "tmnBinary": "101100000111",
+          "modelName": "G2iL+",
+          "productUrl": "https://www.nxp.com/products/SL3S1203_1213"
         },
         {
           "tmnHex": "D12",
           "tmnBinary": "110100010010",
-          "modelName": "UCODE 7xm"
+          "modelName": "UCODE 7xm",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-7xm-1k-7xm-2k-and-7xm-plus:SL3S1004_1014"
         },
         {
           "tmnHex": "D92",
           "tmnBinary": "110110010010",
-          "modelName": "UCODE 7xm+"
+          "modelName": "UCODE 7xm+",
+          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-rain-rfid-uhf/ucode-7xm-1k-7xm-2k-and-7xm-plus:SL3S1004_1014"
         },
         {
           "tmnHex": "C12",
@@ -207,24 +312,8 @@
         {
           "tmnHex": "F92",
           "tmnBinary": "111110010010",
-          "modelName": "UCODE DNA"
-        },
-        {
-          "tmnHex": "894",
-          "tmnBinary": "100010010100",
-          "modelName": "UCODE 8",
-          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-uhf/ucode-8-8m:SL3S1205-15?&fsrch=1&sr=2&pageNum=1"
-        },
-                {
-          "tmnHex": "994",
-          "tmnBinary": "100110010100",
-          "modelName": "UCODE8m",
-          "productUrl": "https://www.nxp.com/products/rfid-nfc/ucode-uhf/ucode-8-8m:SL3S1205-15?&fsrch=1&sr=2&pageNum=1"
-        },
-        {
-          "tmnHex": "995",
-          "tmnBinary": "100110010101",
-          "modelName": "UCODE9"
+          "modelName": "UCODE DNA",
+          "productUrl": "https://www.nxp.com/products/SL3S5002N0FUD"
         }
       ]
     },
@@ -425,54 +514,6 @@
         {
           "tmnHex": "087",
           "tmnBinary": "000010000111",
-          "modelName": "EM4124",
-          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
-        },
-        {
-          "tmnHex": "088",
-          "tmnBinary": "000010001000",
-          "modelName": "EM4124",
-          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
-        },
-        {
-          "tmnHex": "089",
-          "tmnBinary": "000010001001",
-          "modelName": "EM4124",
-          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
-        },
-        {
-          "tmnHex": "08A",
-          "tmnBinary": "000010001010",
-          "modelName": "EM4124",
-          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
-        },
-        {
-          "tmnHex": "08B",
-          "tmnBinary": "000010001011",
-          "modelName": "EM4124",
-          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
-        },
-        {
-          "tmnHex": "08C",
-          "tmnBinary": "000010001100",
-          "modelName": "EM4124",
-          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
-        },
-        {
-          "tmnHex": "08D",
-          "tmnBinary": "000010001101",
-          "modelName": "EM4124",
-          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
-        },
-        {
-          "tmnHex": "08E",
-          "tmnBinary": "000010001110",
-          "modelName": "EM4124",
-          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
-        },
-        {
-          "tmnHex": "08F",
-          "tmnBinary": "000010001111",
           "modelName": "EM4124",
           "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em4124 "
         },
@@ -739,6 +780,126 @@
           "tmnBinary": "000100100011",
           "modelName": "EM4152",
           "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em-aura-sense "
+        },
+        {
+          "tmnHex": "150",
+          "tmnBinary": "000101010000",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "151",
+          "tmnBinary": "000101010001",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "152",
+          "tmnBinary": "000101010010",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "153",
+          "tmnBinary": "000101010011",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "154",
+          "tmnBinary": "000101010100",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "155",
+          "tmnBinary": "000101010101",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "156",
+          "tmnBinary": "000101010110",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "157",
+          "tmnBinary": "000101010111",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "158",
+          "tmnBinary": "000101011000",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "159",
+          "tmnBinary": "000101011001",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "15A",
+          "tmnBinary": "000101011010",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "15B",
+          "tmnBinary": "000101011011",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "15C",
+          "tmnBinary": "000101011100",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "15D",
+          "tmnBinary": "000101011101",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "15E",
+          "tmnBinary": "000101011110",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "15F",
+          "tmnBinary": "000101011111",
+          "modelName": "EM4427",
+          "productUrl": "https://www.emmicroelectronic.com/product/nfc-high-frequency-ics/em-echo-i-em4427-v11-new "
+        },
+        {
+          "tmnHex": "1F0",
+          "tmnBinary": "000111110000",
+          "modelName": "EM4018",
+          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em-aura-air-em4018 "
+        },
+        {
+          "tmnHex": "1F1",
+          "tmnBinary": "000111110001",
+          "modelName": "EM4018",
+          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em-aura-air-em4018 "
+        },
+        {
+          "tmnHex": "1F2",
+          "tmnBinary": "000111110010",
+          "modelName": "EM4018",
+          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em-aura-air-em4018 "
+        },
+        {
+          "tmnHex": "1F3",
+          "tmnBinary": "000111110011",
+          "modelName": "EM4018",
+          "productUrl": "https://www.emmicroelectronic.com/product/epc-and-uhf-ics/em-aura-air-em4018 "
         }
     	]
     },
@@ -1084,65 +1245,105 @@
       "manufacturer": "IDRO Co., Ltd",
       "manufacturerUrl": "www.idro.co.kr"
     },
-        {
+    {
       "mdid": "001000000",
       "manufacturer": "Shanxi Zhongshuo Microelectronics Co., Ltd.",
       "manufacturerUrl": "http://www.zsmicro.com.cn"
     },
-            {
+        {
       "mdid": "001000001",
       "manufacturer": "Beijing Smartchip Microelectronics Technology Company Limited",
       "manufacturerUrl": "http://www.sgitg.sgcc.com.cn"
     },
-                {
+            {
       "mdid": "001000010",
       "manufacturer": "Shanghai Yilian Internet of Things Co., Ltd.",
       "manufacturerUrl": "http://www.ilian-tsp.cn"
     },
-                    {
+    {
       "mdid": "001000011",
       "manufacturer": "T-Head Semiconductor Co., Ltd.",
       "manufacturerUrl": "https://www.t-head.cn"
     },
-                   {
+    {
       "mdid": "001000100",
       "manufacturer": "P&M Information Technology (Shenzhen) Co.,Ltd.",
       "manufacturerUrl": "http://www.pmtechsz.com/"
     },
-                       {
+    {
       "mdid": "001000101",
       "manufacturer": "Brompton Technologies Pte Ltd.",
       "manufacturerUrl": "https://brompton.tech"
     },
-                           {
+    {
       "mdid": "001000110",
       "manufacturer": "Along Star Technology (Hangzhou) Co., Ltd.",
       "manufacturerUrl": "https://www.alongstar.com/"
-          },
-                       {
+    },
+    {
       "mdid": "001000111",
       "manufacturer": "3ALogics Inc.",
       "manufacturerUrl": "http://www.3alogics.com/"
     },
-                           {
+    {
       "mdid": "001001000",
       "manufacturer": "Onecent Technology (Singapore) Pte. Ltd.",
       "manufacturerUrl": "https://www.1cent.sg"
     },
-     {
-          "mdid": "001001001",
+    {
+      "mdid": "001001001",
       "manufacturer": "Silicon Craft Technology Public Company Limited",
       "manufacturerUrl": "https://www.sic.co.th/"
     },
-         {
+    {
           "mdid": "001001010",
       "manufacturer": "Huada Evercore Co.,LTD",
       "manufacturerUrl": "https://www.hdect.com.cn/"
     },
-             {
-          "mdid": "001001011",
+    {
+      "mdid": "001001011",
       "manufacturer": "Shanghai MintSilicon Microelectronics Inc.",
       "manufacturerUrl": "http://www.mintsilicon.com/"
+    },
+    {
+      "mdid": "001001100",
+      "manufacturer": "Chongqing UCchip InfoTech Co., Ltd",
+      "manufacturerUrl": "http://www.ucchip.com"
+    },
+    {
+      "mdid": "001001101",
+      "manufacturer": "Itag Sistemas Inteligentes Ltda.",
+      "manufacturerUrl": "https://itagtecnologia.com.br/"
+	},
+    {
+      "mdid": "001001110",
+      "manufacturer": "Smardust Technology",
+      "manufacturerUrl": "www.smardust.com"
+    },
+    {
+	  "mdid": "001001111",
+      "manufacturer": "Guangdong Shixin Microelectronics Technology Co., Ltd.",
+      "manufacturerUrl": "https://gdsxwdz.com/"
+    },
+    {
+      "mdid": "001010000",
+	  "manufacturer": "C-Star Technology Co., Ltd.",
+      "manufacturerUrl": "http://cstar-tech.com.cn:99"
+    },
+    {
+      "mdid": "001010001",
+	  "manufacturer": "Shanghai Siproin Microeclectronics Co., Ltd.",
+      "manufacturerUrl": "https://www.siproin-ic.com/"
+    },
+    {
+      "mdid": "001010010",
+	  "manufacturer": "Uniforma Limited",
+      "manufacturerUrl": "https://uni-forma.com/"
+    },
+    {
+      "mdid": "001010011",
+	  "manufacturer": "CRINSURANCE SAS",
+      "manufacturerUrl": "https://crinsurancelife.com/#scarf-slider"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "EPC MDID list",
   "publisher": "Digits",
-  "version": "2025-12-13T15:33:00Z",
+  "version": "2026-12-10T00:50:00Z",
   "sourceUrl": "https://www.gs1.org/epcglobal/standards/mdid",
   "email": "MDID@gs1.org",
   "registeredMaskDesigners": [
@@ -2064,6 +2064,45 @@
           "note": ""
         }
       ]
+    },
+    {
+      "mdid": "001010001",
+	    "manufacturer": "Shanghai Siproin Microeclectronics Co., Ltd.",
+      "manufacturerUrl": "https://www.siproin-ic.com/",
+      "chips": [
+        {
+          "tmnHex": "",
+          "tmnBinary": "",
+          "modelName": "PK8",
+          "productUrl": "https://www.siproin-ic.com/wp-content/uploads/2025/11/PK8_V1.0.1_datasheet_E.pdf",
+          "note": ""
+        },
+        {
+          "tmnHex": "",
+          "tmnBinary": "",
+          "modelName": "PK7",
+          "productUrl": "https://www.siproin-ic.com/product/",
+          "note": "still in developement, dual antenna"
+        },
+        {
+          "tmnHex": "",
+          "tmnBinary": "",
+          "modelName": "PK6",
+          "productUrl": "https://www.siproin-ic.com/product/",
+          "note": "still in developpement, GB/T29768-2013 standard"
+        }
+      ]
+    },
+    {
+      "mdid": "001010010",
+	    "manufacturer": "Uniforma Limited",
+      "manufacturerUrl": "https://uni-forma.com/"
+    },
+    {
+      "mdid": "001010011",
+	    "manufacturer": "CRINSURANCE SAS",
+      "manufacturerUrl": "https://crinsurancelife.com/#scarf-slider",
+      "note":"cryogenic sample tracking and ID through RFID with LED indicator"
     }
   ]
 }
